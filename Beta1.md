@@ -1,0 +1,1 @@
+Beta 1.0 is the 2nd installment of the Fenn OS line. All it adds is a text editor and a files app. 
