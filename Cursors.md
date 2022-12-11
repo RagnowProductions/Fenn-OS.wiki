@@ -1,3 +1,3 @@
 # Cursors
-[CuteBoi (Normal)](CuteBoi)<br>
-[Fenn 32x32 (Hover)](Fenn32x32)
+[CuteBoi (Hover)](CuteBoi)<br>
+[Fenn 32x32 (Normal)](Fenn32x32)
